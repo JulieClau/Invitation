@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission Spéciale - Jujutsu Kaisen</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-symbol"></div>
+  <h2>Connexion au Monde Occulte...</h2>
+</div>
+
+<canvas id="particles"></canvas>
+<div id="purpleAura"></div>
+
+<section class="hero">
+  <div class="hero-left">
+    <img src="personnage.png" id="heroCharacter" alt="Personnage">
+  </div>
+
+  <div class="hero-right">
+    <p class="subtitle">CONVOCATION</p>
+    <h1>Une énergie occulte<br>a été détectée...</h1>
+    <h2>Tu es convoqué pour une</h2>
+
+    <div class="missionTitle">
+      MISSION<br>SPÉCIALE
+    </div>
+
+    <button id="acceptMission">J'ACCEPTE LA MISSION</button>
+    <p class="click">Clique pour accepter</p>
+  </div>
+</section>
+
+<section id="transition">
+  <div class="domainText">OUVERTURE DU DOMAINE...</div>
+</section>
+
+<section id="mission">
+  <h2>Mission Acceptée !</h2>
+  <p>Les informations sont révélées...</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📅</div>
+      <div><h3>Date</h3><p>Dimanche 23 août 2026</p></div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🕒</div>
+      <div><h3>Heure</h3><p>14h30 - 17h00</p></div>
+    </div>
+
+    <div class="card">
+      <div class="icon">📍</div>
+      <div><h3>Lieu</h3><p>6 montée du Castagno<br>30350 Lédignan</p></div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏊</div>
+      <div><h3>À prévoir</h3><p>Maillot de bain obligatoire</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <h2>Nous t'attendons, Exorciste !</h2>
+  <p>Prépare-toi pour une journée de défis, de rires et de baignade.</p>
+</section>
+
+<div id="flash"></div>
+<div id="smoke"></div>
+<div id="energyRing"></div>
+<div id="lightningContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
